@@ -1,1 +1,1 @@
-Welcome to the Flashcache wiki!
+You can find FlashCache's documentation at http://github.com/facebook/flashcache/tree/master/doc/.
