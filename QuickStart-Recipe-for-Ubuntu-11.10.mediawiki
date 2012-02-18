@@ -1,4 +1,5 @@
 This page describes setting up and removing Flashcache on Ubuntu 11.10 using an existing root partition.
+It looks like there is a [https://github.com/github/markup/issues/78 bug in the github wiki parser that combines all the lines.]  Until they fix it, just view the source to use this document.
 
 = Resources =
 * https://github.com/facebook/flashcache/blob/master/README-DKMS
