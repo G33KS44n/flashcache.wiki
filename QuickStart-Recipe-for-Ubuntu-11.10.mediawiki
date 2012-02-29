@@ -8,7 +8,7 @@ This page describes setting up and removing Flashcache on Ubuntu 11.10 using an 
 = Instructions =
 <pre>
 # Install pre-reqs
-apt-get install git build-essential dkms build-essential linux-headers-`uname -r`
+apt-get install git build-essential dkms linux-headers-`uname -r`
 
 # Get flashcache source
 git clone https://github.com/facebook/flashcache.git
