@@ -31,7 +31,7 @@ ls -la /dev/disk/by-uuid/
 
 # Create the flashcache device
 # Assuming /dev/sdb is your flashcache SSD, replace with your actual device
-flashcache_create -v -l -p back -b 4096 fc-md /dev/sdb /dev/disk/by-uuid/(UUID_FOUND_ABOVE)
+flashcache_create -v -l -p back -b 4k fc-md /dev/sdb /dev/disk/by-uuid/(UUID_FOUND_ABOVE)
 
 vi /etc/fstab
 # Comment out the line with the device you want to cache
